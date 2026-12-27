@@ -1,0 +1,12 @@
+{
+  "access_token": "fixture",
+  "refresh_token": "rotated",
+  "user": {
+    "id": "u",
+    "email": "alice@example.invalid",
+    "app_metadata": {
+      "provider": "google",
+      "providers": ["google", "github", "email"]
+    }
+  }
+}

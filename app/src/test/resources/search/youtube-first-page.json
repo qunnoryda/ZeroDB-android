@@ -1,0 +1,26 @@
+{
+  "contents": {
+    "twoColumnSearchResultsRenderer": {
+      "primaryContents": {
+        "sectionListRenderer": {
+          "contents": [
+            {"itemSectionRenderer": {"contents": [
+              {"channelRenderer": {"channelId": "ABCDEFGHIJK"}},
+              {"videoRenderer": {"videoId": "ABCDEFGHIJK",
+                "title": {"runs": [{"text": "Band - "}, {"text": "Song"}]},
+                "ownerText": {"runs": [{"text": "BandOfficial"}]},
+                "lengthText": {"simpleText": "4:02"}}},
+              {"videoRenderer": {"videoId": "ABCDEFGHIJK", "title": {"simpleText": "Duplicate"}}},
+              {"videoRenderer": {"videoId": "invalid", "title": {"simpleText": "Invalid ID"}}},
+              {"videoRenderer": {"videoId": "abcdefghijk",
+                "title": {"simpleText": "Live set"},
+                "shortBylineText": {"runs": [{"text": "Artist - Topic"}]}}}
+            ]}},
+            {"continuationItemRenderer": {"continuationEndpoint": {"continuationCommand": {"token": "next-page"}}}}
+          ]
+        }
+      }
+    }
+  },
+  "secondaryContents": {"videoRenderer": {"videoId": "0123456789A", "title": {"simpleText": "Sidebar"}}}
+}

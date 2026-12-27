@@ -1,0 +1,4 @@
+# The code of the app itself: compiled ahead of time instead of during the first minute after a start.
+# The libraries bring profiles of their own.
+HSPLapp/zerodb/player/**->**(**)**
+Lapp/zerodb/player/**;

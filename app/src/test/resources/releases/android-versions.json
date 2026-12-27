@@ -1,0 +1,5 @@
+[
+  {"tag_name":"v2.0.0","assets":[{"browser_download_url":"https://github.com/qunnoryda/ZeroDB-android/releases/download/v2.0.0/ZeroDB.exe"}]},
+  {"tag_name":"v2.0.0","prerelease":true,"assets":[{"browser_download_url":"https://github.com/qunnoryda/ZeroDB-android/releases/download/v2.0.0/test.apk"}]},
+  {"tag_name":"v0.10.0","assets":[{"browser_download_url":"https://github.com/qunnoryda/ZeroDB-android/releases/download/v0.10.0/ZeroDB-0.10.0.apk"}]}
+]

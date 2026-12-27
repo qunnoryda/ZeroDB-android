@@ -1,0 +1,8 @@
+{
+  "code": 200,
+  "result": {"songs": [
+    {"id":1,"name":"Echoes","duration":185000,"artists":[{"name":"Someone else"}]},
+    {"id":2,"name":"Echoes","duration":341000,"artists":[{"name":"Maple Echo"}]},
+    {"id":3,"name":"Echoes","duration":185200,"artists":[{"name":"Maple Echo"}]}
+  ]}
+}

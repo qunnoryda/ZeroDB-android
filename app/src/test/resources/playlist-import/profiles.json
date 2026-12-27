@@ -1,0 +1,4 @@
+{
+  "youtube": {"entries": [{"id":"PLabc","title":"Mix"},{"id":"PLabc","title":"Duplicate"},{"id":"LL","title":"Private likes"},null]},
+  "soundcloud": {"entries": [{"url":"https://soundcloud.com/example/sets/mix?si=x","title":"Set"},{"url":"https://soundcloud.com/example/sets/mix","title":"Duplicate"},{"url":"https://example.org/example/sets/mix","title":"Wrong host"}]}
+}

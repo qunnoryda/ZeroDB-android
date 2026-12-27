@@ -1,0 +1,42 @@
+{
+ "recordings": [
+  {
+   "id": "a78f0f7f-46fc-49c0-919c-a89f4ff9ecdb",
+   "score": 100,
+   "title": "One More Time",
+   "length": 304786,
+   "artist-credit": [
+    {
+     "name": "Daft Punk"
+    }
+   ],
+   "releases": [
+    {
+     "id": "99db0309-35ee-4402-b0a4-70f0a137748b",
+     "title": "Boom 2001"
+    }
+   ]
+  },
+  {
+   "id": "d28cfc80-b16c-47c9-a370-f13f49732e75",
+   "score": 100,
+   "title": "One More Time",
+   "length": 202506,
+   "artist-credit": [
+    {
+     "name": "Daft Punk"
+    }
+   ],
+   "releases": [
+    {
+     "id": "a14d02eb-b5df-4a36-a4f7-d27793efe551",
+     "title": "Until One"
+    },
+    {
+     "id": "44328db6-4fe3-4595-918c-652c7014b023",
+     "title": "Until One"
+    }
+   ]
+  }
+ ]
+}

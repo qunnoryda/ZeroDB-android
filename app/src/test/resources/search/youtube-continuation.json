@@ -1,0 +1,10 @@
+{
+  "onResponseReceivedCommands": [
+    {"appendContinuationItemsAction": {"continuationItems": [
+      {"itemSectionRenderer": {"contents": [
+        {"videoRenderer": {"videoId": "0123456789A", "title": {"runs": [{"text": "More music"}]},
+          "lengthText": {"simpleText": "1:03:02"}}}
+      ]}}
+    ]}}
+  ]
+}

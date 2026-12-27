@@ -1,0 +1,7 @@
+[
+  {"kind":"favorite","uid":"first","data":{"recording":"r1","created_at":10},"updated_at":10,"deleted":false,"server_seq":1},
+  {"kind":"favorite","uid":"second","data":{"recording":"r2","created_at":20},"updated_at":20,"deleted":false,"server_seq":2},
+  {"kind":"favorite","uid":"removed","data":{},"updated_at":40,"deleted":true,"server_seq":3},
+  {"kind":"favorite","uid":"new","data":{"recording":"r4","created_at":50},"updated_at":50,"deleted":false,"server_seq":4},
+  {"kind":"setting","uid":"collection.favorite_order","data":{"order":["first","removed","second","first"]},"updated_at":60,"deleted":false,"server_seq":5}
+]

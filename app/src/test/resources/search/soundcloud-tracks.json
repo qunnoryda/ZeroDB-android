@@ -1,0 +1,16 @@
+{
+  "collection": [
+    {"kind": "track", "sharing": "public", "permalink_url": "https://soundcloud.com/band/song",
+      "title": "Band - Song", "duration": 245001, "publisher_metadata": {"artist": "The Band"},
+      "artwork_url": "https://i1.sndcdn.com/artworks-fixture-large.jpg"},
+    {"kind": "track", "permalink_url": "https://soundcloud.com/band/song", "title": "Duplicate"},
+    {"kind": "track", "policy": "BLOCK", "permalink_url": "https://soundcloud.com/band/blocked", "title": "Blocked"},
+    {"kind": "track", "sharing": "private", "permalink_url": "https://soundcloud.com/band/private", "title": "Private"},
+    {"kind": "track", "streamable": false, "permalink_url": "https://soundcloud.com/band/no-stream", "title": "No stream"},
+    {"kind": "playlist", "permalink_url": "https://soundcloud.com/band/list", "title": "Playlist"},
+    {"kind": "track", "permalink_url": "https://example.com/band/other", "title": "Unexpected host"},
+    {"kind": "track", "permalink_url": "https://soundcloud.com/other/another", "title": "Another",
+      "artwork_url": "https://example.com/cover.jpg",
+      "user": {"username": "Other", "avatar_url": "https://i1.sndcdn.com/avatar-fixture-large.jpg"}}
+  ]
+}

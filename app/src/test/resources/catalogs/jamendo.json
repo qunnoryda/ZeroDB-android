@@ -1,0 +1,8 @@
+{
+  "headers": {"status": "success", "code": 0},
+  "results": [
+    {"id":"1234","name":"Harbour Lights","artist_name":"Maple Echo","album_name":"Shoreline","duration":187,"audio":"https://prod-1.storage.jamendo.com/?trackid=1234","album_image":"https://usercontent.jamendo.com/?type=album&id=14"},
+    {"id":"1235","name":"Unavailable","audio":""},
+    {"id":"1236","name":"Untrusted URL","audio":"https://jamendo.com.example.test/audio"}
+  ]
+}

@@ -1,0 +1,4 @@
+{"ref":null,"event":"presence_state","topic":"realtime:devices:u","payload":{
+  "phone":{"metas":[{"phx_ref":"F1","v":1,"name":"Pixel 8","platform":"android","app":"0.6.5"}]},
+  "pc":{"metas":[{"phx_ref":"F2","v":1,"name":"Компьютер","platform":"windows","app":"2.0.0"}]}
+}}

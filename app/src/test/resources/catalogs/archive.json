@@ -1,0 +1,10 @@
+{
+  "metadata":{"identifier":"harbour-audio","creator":"Maple Echo","licenseurl":"https://creativecommons.org/licenses/by/4.0/"},
+  "files":[
+    {"name":"audio/02 Horizon.flac","title":"Horizon","format":"Flac","length":"3:01","track":"2/2"},
+    {"name":"audio/01 Dawn & Dusk.mp3","title":"Dawn & Dusk","format":"VBR MP3","length":"154.23","track":"1/2"},
+    {"name":"cover.jpg","format":"JPEG"},
+    {"name":"../wrong.mp3","format":"VBR MP3"},
+    {"name":"private.mp3","format":"VBR MP3","private":true}
+  ]
+}

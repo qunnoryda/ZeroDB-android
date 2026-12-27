@@ -1,0 +1,7 @@
+{
+  "response":{"sections":[{"hits":[
+    {"result":{"title":"Echoes","primary_artist":{"name":"Maple Echo"},"url":"https://genius.com.example.test/Echoes-lyrics"}},
+    {"result":{"title":"Echoes (Demo)","primary_artist":{"name":"Another Artist"},"url":"https://genius.com/Incorrect-lyrics"}},
+    {"result":{"title":"Echoes","primary_artist":{"name":"Maple Echo"},"url":"https://genius.com/Maple-echo-echoes-lyrics"}}
+  ]}]}
+}

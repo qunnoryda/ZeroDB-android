@@ -1,0 +1,4 @@
+{"ref":null,"event":"presence_diff","topic":"realtime:devices:u","payload":{
+  "joins":{},
+  "leaves":{"pc":{"metas":[{"phx_ref":"F3","v":1,"name":"Кабинет","platform":"windows","app":"2.0.0"}]}}
+}}

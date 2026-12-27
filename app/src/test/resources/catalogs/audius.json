@@ -1,0 +1,7 @@
+{
+  "data": [
+    {"id":"aBCD12","title":"Morning Haze","duration":60,"user":{"name":"Maple Echo"},"artwork":{"480x480":"https://content.audius.co/cover.jpg"}},
+    {"id":"blocked","title":"Unavailable","is_streamable":false},
+    {"id":"gated","title":"Limited access","stream_conditions":{"usdc_purchase":{"price":1}}}
+  ]
+}

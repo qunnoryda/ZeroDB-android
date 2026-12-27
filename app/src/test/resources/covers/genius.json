@@ -1,0 +1,44 @@
+{
+ "response": {
+  "sections": [
+   {
+    "type": "song",
+    "hits": [
+     {
+      "result": {
+       "title": "Дорадура (Dorafool)",
+       "url": "https://genius.com/Dora-dorafool-lyrics",
+       "song_art_image_url": "https://images.genius.com/d3064940c131a7633c9db14562208928.1000x1000x1.png",
+       "primary_artist": {
+        "name": "Дора (Dora)",
+        "image_url": "https://images.genius.com/f9fce4af2755cf0fb2f251da8500675b.1000x1000x1.png"
+       }
+      }
+     },
+     {
+      "result": {
+       "title": "Дора (Dora) - Дорадура (Dorafool) (English Translation)",
+       "url": "https://genius.com/Genius-english-translations-dora-dorafool-english-translation-lyrics",
+       "song_art_image_url": "https://images.genius.com/d3064940c131a7633c9db14562208928.1000x1000x1.png",
+       "primary_artist": {
+        "name": "Genius English Translations",
+        "image_url": "https://images.genius.com/929840dc0bf4396c9023e268a0d08248.1000x1000x1.png"
+       }
+      }
+     },
+     {
+      "result": {
+       "title": "Дора (Dora) - Дорадура (Dorafool) (Romanized)",
+       "url": "https://genius.com/Genius-romanizations-dora-dorafool-romanized-lyrics",
+       "song_art_image_url": "https://images.genius.com/d3064940c131a7633c9db14562208928.1000x1000x1.png",
+       "primary_artist": {
+        "name": "Genius Romanizations",
+        "image_url": "https://images.genius.com/086f5809e96b133dd536982629e5844b.1000x1000x1.png"
+       }
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
